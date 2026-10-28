@@ -1,6 +1,5 @@
-package practica_examen;
+package practicas_examen;
 
-import java.time.LocalDate;
 import java.util.ArrayList;
 
 public class jjsjs {

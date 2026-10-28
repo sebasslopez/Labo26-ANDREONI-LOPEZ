@@ -1,5 +1,4 @@
-package practica_examen;
-import practica_examen.CohereM;
+package practicas_examen;
 
 public class Tecnicos {
     private String nombre;

@@ -1,4 +1,4 @@
-package practica_examen;
+package practicas_examen;
 
 public class CohereM {
     private String nombre;
