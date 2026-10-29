@@ -24,7 +24,7 @@ private HashSet<String> prohibidos;
     public void prepararEstacionTrabajo() {
         System.out.println("guarde los materiales");
         for( String s : prohibidos){
-            System.out.println(prohibidos);
+            System.out.println(s);
         }
     }
 }

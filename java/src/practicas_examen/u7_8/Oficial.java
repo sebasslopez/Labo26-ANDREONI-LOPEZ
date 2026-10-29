@@ -29,4 +29,9 @@ public class Oficial extends Ayudante{
             }
         }
     }
+
+    @Override
+    public void fabricacionYenvoltura() {
+
+    }
 }

@@ -7,7 +7,7 @@ public class MaestroArtesano extends Ayudante {
 
     public MaestroArtesano(String nombre, String apellido, Fecha f, String aldeaOG, Taller taller, int tiempoMax) {
         super(nombre, apellido, f, aldeaOG, taller);
-        this.tiempoMax = tiempoMax;
+        this.tiempoMax = 120;
     }
 
     public int getTiempoMax() {
@@ -19,4 +19,9 @@ public class MaestroArtesano extends Ayudante {
     }
 
 
+    @Override
+    public void prepararEstacionTrabajo() {
+        tiempoMax-=10;
+        System.out.println("me quedan "+tiempoMax+" disponible ");
+    }
 }
