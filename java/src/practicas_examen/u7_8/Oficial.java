@@ -30,8 +30,12 @@ public class Oficial extends Ayudante{
         }
     }
 
-    @Override
-    public void fabricacionYenvoltura() {
 
+    public void fabricar(Regalo r) throws NoTenesEseMaterialException{
+        for(String s: r.getMateriales().keySet()){
+            if(!materiales.containsKey(s)){
+                throw new NoTenesEseMaterialException("no tenes ese material");
+            }
+        }
     }
 }

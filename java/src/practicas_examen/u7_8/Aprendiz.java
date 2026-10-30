@@ -27,4 +27,13 @@ private HashSet<String> prohibidos;
             System.out.println(s);
         }
     }
+
+
+    public void envolverr(Regalo r) throws MaterialProhibidoException {
+        for(String s: r.getMateriales().keySet()) {
+            if (prohibidos.contains(s)) {
+                throw new MaterialProhibidoException("no podes usar esos materiales");
+            }
+        }
+    }
 }

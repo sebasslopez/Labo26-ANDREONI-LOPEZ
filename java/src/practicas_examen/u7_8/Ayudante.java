@@ -30,5 +30,5 @@ public  abstract class Ayudante extends Persona {
     }
 
     public  abstract void prepararEstacionTrabajo();
-    public abstract void fabricacionYenvoltura();
+
 }
